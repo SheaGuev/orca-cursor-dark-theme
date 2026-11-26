@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "id": "cursor-dark-theme",
+  "name": "Cursor Dark (unofficial)",
+  "version": "0.1.0",
+  "execution": "data",
+  "description": "An unofficial dark theme modelled on Cursor's default editor colors: teal keywords, orange types, pink strings on a #181818 editor.",
+  "license": "MIT",
+  "engines": { "orca": ">=1.4.246" },
+  "contributes": {
+    "themes": [{ "id": "cursor-dark", "title": "Cursor Dark (unofficial)", "path": "themes/cursor-dark.json" }]
+  },
+  "capabilities": []
+}
